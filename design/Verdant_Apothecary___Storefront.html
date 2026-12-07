@@ -1,0 +1,553 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verdant Apothecary — Storefront</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e04e3f728d41c71f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'success-container': '#D4F0E0',
+        'on-success-container': '#0B3D26',
+        'warning': '#8E4D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8CC',
+        'on-warning-container': '#4A2600',
+        'light-primary': '#003751',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4E6B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#99462A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBD0',
+        'light-on-secondary-container': '#5C1902',
+        'light-tertiary': '#4B2C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#F9F9FC',
+        'light-surface-dim': '#D9DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F6',
+        'light-surface-container': '#EDEEF0',
+        'light-surface-container-high': '#E8E8EB',
+        'light-surface-container-highest': '#E2E2E5',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#DDE3EA',
+        'light-on-surface-variant': '#41474D',
+        'light-outline': '#72787E',
+        'light-outline-variant': '#C1C7CE',
+        'light-inverse-surface': '#2E3133',
+        'light-inverse-on-surface': '#F0F0F3',
+        'light-inverse-primary': '#9FCCEE',
+        'dark-primary': '#9FCCEE',
+        'dark-on-primary': '#00344D',
+        'dark-primary-container': '#1D4E6B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5C1902',
+        'dark-secondary-container': '#7D3117',
+        'dark-on-secondary-container': '#FFDBD0',
+        'dark-tertiary': '#F1BD7F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#66420F',
+        'dark-on-tertiary-container': '#FFDDB8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111416',
+        'dark-on-background': '#E2E2E5',
+        'dark-surface': '#111416',
+        'dark-surface-dim': '#111416',
+        'dark-surface-bright': '#37393C',
+        'dark-surface-container-lowest': '#0C0E10',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#282A2C',
+        'dark-surface-container-highest': '#333537',
+        'dark-on-surface': '#E2E2E5',
+        'dark-surface-variant': '#41474D',
+        'dark-on-surface-variant': '#C1C7CE',
+        'dark-outline': '#8B9198',
+        'dark-outline-variant': '#41474D',
+        'dark-inverse-surface': '#E2E2E5',
+        'dark-inverse-on-surface': '#2E3133',
+        'dark-inverse-primary': '#356381',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Overpass:wght@400;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col border-x border-light-outline-variant">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span class="w-7 h-7 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span>
+        </span>
+        <div>
+          <p class="font-headline text-title-md text-light-on-surface leading-none" data-design-text-token="title-md">Verdant</p>
+          <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Apothecary</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button type="button" id="loyalty-pill-btn" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-light-secondary-container text-light-on-secondary-container rounded-full border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low" aria-label="Leaf Points balance: 1,240 points">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">eco</span>
+          <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm" id="header-points">1,240 pts</span>
+        </button>
+
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="open-bag-btn" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-9 h-9 bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" id="bag-count-badge" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-5 h-5 px-1 bg-light-secondary text-light-on-secondary rounded-full tabular-nums">
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm" id="bag-count">2</span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-4 pb-24 flex flex-col gap-6">
+
+      <!-- Editorial Hero Deal Banner -->
+      <section aria-label="Seasonal promotion" class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-primary">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXfVIBmf8rFBUmNuTDxB6SQzkpgTfBfvDw9Who66F_zeNDV1G8GTzanL9x20foQhsibygCyDLZC2iuoWyjlhg1MOQDkPKBkBlLfzugscEiNgyfd_gaXa1bjtIYGZaSLvSn455P1JkrZIX-o1MvV7zna8FW_pdJUWAOJwcLqlerMbVvpgrEyK5DS1g4s_Fx9TA8hT6PlWm4WsGq7nGt8iFQtD-CN1M1Whujb3q_uzOgoDeS2PoZs7SYOV2z7QL0" alt="Winter barrier skincare serums and botanicals" class="w-full h-44 object-cover" data-stitch-original-src="3fc1ee4b59e686c2===../../images/hero_winter_skincare.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-light-primary via-light-primary/70 to-light-primary/20 p-4 flex flex-col justify-end gap-2">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center px-2 py-0.5 bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md" data-design-text-token="label-md">Winter Sold · -20%</span>
+            <span class="inline-flex items-center px-2 py-0.5 bg-light-surface-container-lowest text-light-primary rounded-sm font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2x Leaf Pts</span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-primary text-balance" data-design-text-token="headline-lg-mobile">
+            Barrier repair essentials
+          </h1>
+          <p class="font-body text-body-sm text-light-on-primary text-pretty" data-design-text-token="body-sm">
+            Pharmacist-curated ceramides and thermal hydration through Dec 20.
+          </p>
+        </div>
+      </section>
+
+      <!-- Category Filter Tabs -->
+      <section aria-label="Product categories">
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Storefront categories" class="flex items-center gap-4 border-b border-light-outline-variant overflow-x-auto">
+            <button role="tab" aria-selected="true" data-category="all" class="category-tab pb-2.5 border-b-2 border-light-primary text-light-primary font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All items</span>
+            </button>
+            <button role="tab" aria-selected="false" data-category="skincare" class="category-tab pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Skincare</span>
+            </button>
+            <button role="tab" aria-selected="false" data-category="supplements" class="category-tab pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Supplements</span>
+            </button>
+            <button role="tab" aria-selected="false" data-category="solds" class="category-tab pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md whitespace-nowrap transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Deals &amp; Solds</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Catalog Grid -->
+      <section aria-label="Store catalog" class="flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Storefront catalog</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm" id="catalog-count">6 articles</span>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-2 items-stretch gap-3">
+          <!-- Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="skincare solds" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk_cCpWA8Ve0M-6L-eCtJbuAd1uzGvbuKcIH-uhiBhdypv9ZlOvOVZbq5nyVuVcpbMd5uQKGSu2ZPq3n8PPtGsc-PjUJ9K0QixX5lF5v3udru77U3XckMjQAPYU-FaK_args_c0MXJae-wfbYuO5tmCY4RL_zX2wDO6WjbMjFTCYshEnl73A5oXMbFWiKIQxAXConuw5cOto7KND7QRLiiEO_EJWYJ3PO36G1cxvKUiaJROIjmu8_L" alt="Cicaplast Baume B5+ 100ml" class="w-full h-36 object-cover" data-stitch-original-src="7763848f37fc6d30===../../images/prod_cicaplast.jpg">
+                <span class="absolute top-2 left-2 px-1.5 py-0.5 bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md" data-design-text-token="label-md">-20% Sold</span>
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">La Roche-Posay</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Cicaplast Baume B5+ 100ml</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€13.50</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+27 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Cicaplast Baume B5+" data-price="13.50" data-pts="27" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="skincare" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSnAa8LXIulaEqvViyuAgkU4Y_oEnfrNuSRh3Fapd-3NGoNuiQE4GS4eFWdxIgyhhE8EqSr3HMLbyGj2yUPB6XG5SW5jiFw-RQFIUhH187qMSkw_QnHd8E4T5juX-IQeSjwUui_9lrNBO0arY1-s4sXYnZ-fd05htI9mT9Cd_6fKe0m-4oqXT0wCDV-aFMs8FheUcYToTHo_wB_glGn_AMqws9MxmHRztwSgnqvFqeIBSudyPrTR_qmQ" alt="Hyalu B5 Pure Serum 30ml" class="w-full h-36 object-cover" data-stitch-original-src="5e4d9464648185e8===../../images/prod_hyaluronic.jpg">
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Vichy</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Minéral 89 Hyaluronic Serum</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€24.90</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+25 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Minéral 89 Serum" data-price="24.90" data-pts="25" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="skincare solds" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDP7zwYuIdAWQMnrqqil8AaA8bqNT7GVT-2pwYhwSm-SBfiwqOpjQrpkSeGMwZmiAbxf7lRg1xk-93r0psxHB4ngwv9l_sJHvxirCd1-FAEphaGytk4DvtjkB2jYX7uhwgL_pUIETV4rzTu_GwUUCsEsa75-H1BaRBbMGV-b_vezczCgYdw2Ou8oFws2Ktz_x_3ceg-chvmlBPf0JlbohYCElT9sm2Gyq3YTxvfAq6UPP_iJwil_ArO" alt="UVMune 400 Invisible Fluid SPF50+" class="w-full h-36 object-cover" data-stitch-original-src="1700b6c039f0d64e===../../images/prod_spf_fluid.jpg">
+                <span class="absolute top-2 left-2 px-1.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container rounded-sm border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">2 for €30</span>
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">SVR</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Sun Secure Fluid SPF50+ 50ml</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€17.40</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+18 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Sun Secure Fluid SPF50+" data-price="17.40" data-pts="18" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="supplements" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX0wSQd358akat8rNQejOmwoYCdLyzEqTpZtYnC4QpwVFNxHZRjY5bC1Q0U09hLbRBxuLsb97bl6r0EcHIXVspm7KP7-u4THcic8fusJZ3p6WL3MZYB1ew5s1NpSqAk1ueUD_2zHijTl8sIb2WzDHXzoAWIUoH0Co6exf20grSQMUeOkFfssSNOiOZcJ6cS8BPaG5BGVpdG0UNZWI9e_1VkiEJWZ2EGrLByykPitN4CtZRinmRAkU" alt="Magnesium Bisglycinate 90 Caps" class="w-full h-36 object-cover" data-stitch-original-src="2a423345dd815364===../../images/prod_magnesium.jpg">
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Nutri&amp;Co</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Magnesium Bisglycinate 90ct</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€21.90</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+22 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Magnesium Bisglycinate" data-price="21.90" data-pts="22" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="skincare" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvVA7awzlZ8GhiMSBhwDz4aa_KcTbw0P_rT2Yb30Tmr0kaBbK5RTxkavVKs_cmLP_ABJ5_R5RqsrT7c1D5TTew5robPRtSzcISF7oiDFHxXb9J66aBM9Lwp1HFYO2LjmnSSTiTNeM5BuqDSEldWlAcey2FQdR5FUF6IV-aT7Al770-qZzJGPfXm9B1vBuTqKiiKGSA0x6BcGpFELupUESZJ3JKLUBxhKttzwbQIafJaPeyyaeK12OmnTY_" alt="Avène Thermal Spring Water 300ml" class="w-full h-36 object-cover" data-stitch-original-src="2734bc0df8746979===../../images/prod_thermal_mist.jpg">
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Eau Thermale Avène</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Thermal Spring Water 300ml</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€14.50</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+15 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Thermal Spring Water" data-price="14.50" data-pts="15" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-cat="skincare solds" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative bg-light-surface-container-low border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0y8IVcf8NA15C_LDEU-nX09GKNAiThnuGy3P4fDaBsXIW3M2o4k2eDv1ztKMLg6Hkwx4Bni7sw315R5Tx7_xa6nzvuTfzyvHT2G_LgYpn8a-icTD7SSWb5lMChLp0TbcWFc-IPfCD_VjpDPcPJunPtxG0rhWBdsLYc10myI3lLmzfOuRPBVuAl-M-cpXIjY8OAyI51YRGCei8JGsAck7SpYdCybNqrxKulYaqcRK9zh8o4uyCZwz776YB" alt="Lipid-Replenishing Cleansing Oil 400ml" class="w-full h-36 object-cover" data-stitch-original-src="fe399c3415fbf2d8===../../images/prod_cleansing_oil.jpg">
+                <span class="absolute top-2 left-2 px-1.5 py-0.5 bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md" data-design-text-token="label-md">-15% Sold</span>
+              </div>
+              <div class="p-3 flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Bioderma</span>
+                <h3 class="font-title text-title-sm text-light-on-surface leading-snug" data-design-text-token="title-sm">Atoderm Cleansing Oil 400ml</h3>
+                <div class="flex items-baseline justify-between gap-1 pt-1">
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€15.20</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+30 pts</span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-3 pb-3">
+              <button type="button" data-name="Atoderm Cleansing Oil" data-price="15.20" data-pts="30" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Add to bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- In-Store Event Spotlight -->
+      <section aria-label="Upcoming store event">
+        <article data-component-id="card-interactive" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 bg-light-tertiary-container text-light-on-tertiary-container rounded-sm font-label text-label-md" data-design-text-token="label-md">Store Event</span>
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+50 Leaf Pts</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Winter Skin Diagnostic</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sat, Dec 12 · 10:30 AM · 4 spots left</p>
+          </div>
+          <button type="button" class="shrink-0 px-3 py-2 bg-light-surface-container-lowest text-light-primary rounded border border-light-outline-variant font-label text-label-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Reserve</span>
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary mobile navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-4 py-2 grid grid-cols-4 gap-2">
+      <button type="button" class="flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">storefront</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Catalog</span>
+      </button>
+      <button type="button" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_offer</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Deals</span>
+      </button>
+      <button type="button" id="nav-loyalty-btn" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Loyalty</span>
+      </button>
+      <button type="button" id="nav-bag-btn" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Bag</span>
+      </button>
+    </nav>
+
+    <!-- Slide-up Bag & Loyalty Checkout Sheet -->
+    <div id="bag-drawer" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-lg p-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Your bag</h2>
+          <button type="button" id="close-bag-btn" aria-label="Close bag" class="w-8 h-8 inline-flex items-center justify-center rounded border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <ul id="bag-items-list" class="flex flex-col gap-2 max-h-44 overflow-y-auto"></ul>
+
+        <!-- Loyalty Redemption Toggle -->
+        <label class="flex items-center justify-between gap-3 p-3 bg-light-surface-container-low border border-light-outline-variant rounded cursor-pointer">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">eco</span>
+            <div>
+              <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Redeem 500 Leaf Pts</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Save €5.00 on this order</p>
+            </div>
+          </div>
+          <input type="checkbox" id="redeem-pts-toggle" class="rounded border-light-outline text-light-primary focus:ring-light-primary">
+        </label>
+
+        <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+          <div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Total · <span id="bag-earn-pts" class="font-mono text-light-primary tabular-nums">+52 pts</span></p>
+            <p class="font-mono text-title-lg text-light-on-surface tabular-nums" id="bag-total">€38.40</p>
+          </div>
+          <button type="button" id="checkout-btn" class="px-5 py-2.5 bg-light-primary text-light-on-primary rounded border border-light-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Complete order</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function() {
+      const bag = [
+        { name: 'Cicaplast Baume B5+', price: 13.50, pts: 27 },
+        { name: 'Minéral 89 Serum', price: 24.90, pts: 25 }
+      ];
+      let userPoints = 1240;
+
+      const tabs = document.querySelectorAll('.category-tab');
+      const cards = document.querySelectorAll('.product-card');
+      const catalogCount = document.getElementById('catalog-count');
+      const bagCountEl = document.getElementById('bag-count');
+      const bagDrawer = document.getElementById('bag-drawer');
+      const bagItemsList = document.getElementById('bag-items-list');
+      const bagTotalEl = document.getElementById('bag-total');
+      const bagEarnPtsEl = document.getElementById('bag-earn-pts');
+      const redeemToggle = document.getElementById('redeem-pts-toggle');
+      const headerPointsEl = document.getElementById('header-points');
+
+      function renderBag() {
+        bagCountEl.textContent = String(bag.length);
+        bagItemsList.innerHTML = bag.map((item, idx) =>
+          `<li class="flex items-center justify-between text-body-md py-1.5 border-b border-light-outline-variant last:border-b-0">
+            <span class="text-light-on-surface">${item.name}</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">€${item.price.toFixed(2)}</span>
+          </li>`
+        ).join('');
+        const subtotal = bag.reduce((sum, i) => sum + i.price, 0);
+        const earn = bag.reduce((sum, i) => sum + i.pts, 0);
+        const discount = redeemToggle.checked ? 5.00 : 0;
+        const total = Math.max(0, subtotal - discount);
+        bagTotalEl.textContent = `€${total.toFixed(2)}`;
+        bagEarnPtsEl.textContent = `+${earn} pts`;
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('border-light-primary', 'text-light-primary');
+            t.classList.add('border-transparent', 'text-light-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('border-light-primary', 'text-light-primary');
+          tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+
+          const cat = tab.dataset.category;
+          let visible = 0;
+          cards.forEach(card => {
+            const cats = card.dataset.cat.split(' ');
+            const show = cat === 'all' || cats.includes(cat);
+            card.classList.toggle('hidden', !show);
+            if (show) visible++;
+          });
+          catalogCount.textContent = `${visible} articles`;
+        });
+      });
+
+      document.querySelectorAll('.add-to-bag-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          bag.push({
+            name: btn.dataset.name,
+            price: parseFloat(btn.dataset.price),
+            pts: parseInt(btn.dataset.pts, 10)
+          });
+          renderBag();
+          const label = btn.querySelector('span');
+          const orig = label.textContent;
+          label.textContent = 'Added';
+          setTimeout(() => { label.textContent = orig; }, 900);
+        });
+      });
+
+      document.getElementById('open-bag-btn').addEventListener('click', () => {
+        renderBag();
+        bagDrawer.classList.remove('hidden');
+      });
+      document.getElementById('nav-bag-btn').addEventListener('click', () => {
+        renderBag();
+        bagDrawer.classList.remove('hidden');
+      });
+      document.getElementById('close-bag-btn').addEventListener('click', () => {
+        bagDrawer.classList.add('hidden');
+      });
+      redeemToggle.addEventListener('change', renderBag);
+
+      document.getElementById('checkout-btn').addEventListener('click', () => {
+        const earned = bag.reduce((sum, i) => sum + i.pts, 0);
+        if (redeemToggle.checked && userPoints >= 500) userPoints -= 500;
+        userPoints += earned;
+        headerPointsEl.textContent = `${userPoints.toLocaleString()} pts`;
+        bag.length = 0;
+        redeemToggle.checked = false;
+        renderBag();
+        bagDrawer.classList.add('hidden');
+      });
+
+      renderBag();
+    })();
+  </script>
+
+
+</body></html>

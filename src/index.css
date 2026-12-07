@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Colors */
+  --color-success: #1B6B46;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D4F0E0;
+  --color-on-success-container: #0B3D26;
+
+  --color-warning: #8E4D00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8CC;
+  --color-on-warning-container: #4A2600;
+
+  /* Light Palette from Stitch Tokens */
+  --color-light-primary: #003751;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1D4E6B;
+  --color-light-on-primary-container: #FFFFFF;
+
+  --color-light-secondary: #99462A;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDBD0;
+  --color-light-on-secondary-container: #5C1902;
+
+  --color-light-tertiary: #4B2C00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDDB8;
+  --color-light-on-tertiary-container: #472A00;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F9F9FC;
+  --color-light-on-background: #1A1C1E;
+  --color-light-surface: #F9F9FC;
+  --color-light-surface-dim: #D9DADC;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3F6;
+  --color-light-surface-container: #EDEEF0;
+  --color-light-surface-container-high: #E8E8EB;
+  --color-light-surface-container-highest: #E2E2E5;
+
+  --color-light-on-surface: #1A1C1E;
+  --color-light-surface-variant: #DDE3EA;
+  --color-light-on-surface-variant: #41474D;
+  --color-light-outline: #72787E;
+  --color-light-outline-variant: #C1C7CE;
+  --color-light-inverse-surface: #2E3133;
+  --color-light-inverse-on-surface: #F0F0F3;
+  --color-light-inverse-primary: #9FCCEE;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Overpass", system-ui, sans-serif;
+  --font-body: "Overpass", system-ui, sans-serif;
+  --font-label: "Overpass", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  button:not(:disabled),
+  a[href],
+  [role="tab"] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

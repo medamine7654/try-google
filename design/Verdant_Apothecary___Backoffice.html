@@ -1,0 +1,571 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verdant Apothecary — Backoffice</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e04e3f728d41c71f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'success-container': '#D4F0E0',
+        'on-success-container': '#0B3D26',
+        'warning': '#8E4D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8CC',
+        'on-warning-container': '#4A2600',
+        'light-primary': '#003751',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4E6B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#99462A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBD0',
+        'light-on-secondary-container': '#5C1902',
+        'light-tertiary': '#4B2C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#472A00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#F9F9FC',
+        'light-surface-dim': '#D9DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F6',
+        'light-surface-container': '#EDEEF0',
+        'light-surface-container-high': '#E8E8EB',
+        'light-surface-container-highest': '#E2E2E5',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#DDE3EA',
+        'light-on-surface-variant': '#41474D',
+        'light-outline': '#72787E',
+        'light-outline-variant': '#C1C7CE',
+        'light-inverse-surface': '#2E3133',
+        'light-inverse-on-surface': '#F0F0F3',
+        'light-inverse-primary': '#9FCCEE',
+        'dark-primary': '#9FCCEE',
+        'dark-on-primary': '#00344D',
+        'dark-primary-container': '#1D4E6B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5C1902',
+        'dark-secondary-container': '#7D3117',
+        'dark-on-secondary-container': '#FFDBD0',
+        'dark-tertiary': '#F1BD7F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#66420F',
+        'dark-on-tertiary-container': '#FFDDB8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111416',
+        'dark-on-background': '#E2E2E5',
+        'dark-surface': '#111416',
+        'dark-surface-dim': '#111416',
+        'dark-surface-bright': '#37393C',
+        'dark-surface-container-lowest': '#0C0E10',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#282A2C',
+        'dark-surface-container-highest': '#333537',
+        'dark-on-surface': '#E2E2E5',
+        'dark-surface-variant': '#41474D',
+        'dark-on-surface-variant': '#C1C7CE',
+        'dark-outline': '#8B9198',
+        'dark-outline-variant': '#41474D',
+        'dark-inverse-surface': '#E2E2E5',
+        'dark-inverse-on-surface': '#2E3133',
+        'dark-inverse-primary': '#356381',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Overpass:wght@400;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full flex bg-light-surface">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="min-h-screen w-60 shrink-0 bg-light-surface-container-low border-r border-light-outline-variant flex flex-col justify-between p-4">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-2.5 px-2 pt-1">
+          <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+          </span>
+          <div>
+            <p class="font-headline text-title-md text-light-on-surface leading-none" data-design-text-token="title-md">Verdant</p>
+            <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Store Backoffice</p>
+          </div>
+        </div>
+
+        <nav aria-label="Backoffice navigation" class="flex flex-col gap-1">
+          <button type="button" data-nav-target="articles" class="sidebar-nav-btn w-full flex items-center gap-3 px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg text-left">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg">Articles</span>
+          </button>
+          <button type="button" data-nav-target="deals" class="sidebar-nav-btn w-full flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span>
+            <span data-design-text-token="label-lg">Deals &amp; Solds</span>
+          </button>
+          <button type="button" data-nav-target="events" class="sidebar-nav-btn w-full flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">event</span>
+            <span data-design-text-token="label-lg">Events</span>
+          </button>
+          <button type="button" class="w-full flex items-center gap-3 px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-high font-label text-label-lg text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+            <span data-design-text-token="label-lg">Leaf Loyalty</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="border-t border-light-outline-variant pt-4 px-2 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container inline-flex items-center justify-center font-label text-label-md">CL</div>
+        <div>
+          <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Claire Laurent</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lead Pharmacist</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Top Bar -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-8 py-4 flex items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Store management</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Publish articles, launch seasonal solds, and schedule in-store events.</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button type="button" id="open-create-deal-btn" class="inline-flex items-center gap-2 px-4 py-2.5 bg-light-surface-container-lowest text-light-primary rounded border border-light-outline-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sell</span>
+            <span data-design-text-token="label-lg">New deal / sold</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="open-create-article-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-light-primary text-light-on-primary rounded border border-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Create article</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-8 max-w-7xl w-full flex flex-col gap-8">
+
+        <!-- KPI Strip -->
+        <section aria-label="Store metrics" class="grid grid-cols-4 items-stretch gap-6">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+            <header class="flex items-baseline justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Active articles</h2>
+              <span class="font-mono text-mono-sm bg-success-container text-on-success-container px-2 py-0.5 rounded-sm tabular-nums" data-design-text-token="mono-sm">+6 added</span>
+            </header>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg" id="kpi-articles">148</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+            <header class="flex items-baseline justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Deals &amp; Solds</h2>
+              <span class="font-mono text-mono-sm bg-light-secondary-container text-light-on-secondary-container px-2 py-0.5 rounded-sm tabular-nums" data-design-text-token="mono-sm">Live</span>
+            </header>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg" id="kpi-deals">14</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+            <header class="flex items-baseline justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Store events</h2>
+              <span class="font-mono text-mono-sm bg-light-tertiary-container text-light-on-tertiary-container px-2 py-0.5 rounded-sm tabular-nums" data-design-text-token="mono-sm">This month</span>
+            </header>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg" id="kpi-events">3</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+            <header class="flex items-baseline justify-between gap-2">
+              <h2 class="font-title text-title-sm text-light-on-surface-variant" data-design-text-token="title-sm">Leaf Members</h2>
+              <span class="font-mono text-mono-sm bg-success-container text-on-success-container px-2 py-0.5 rounded-sm tabular-nums" data-design-text-token="mono-sm">+18%</span>
+            </header>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">2,840</p>
+          </article>
+        </section>
+
+        <!-- Tabbed Management Workspace -->
+        <section aria-label="Catalog and campaign management" class="flex flex-col gap-5">
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+            <div role="tablist" aria-label="Management modules" class="flex items-center gap-8 border-b border-light-outline-variant">
+              <button role="tab" id="bo-tab-articles" aria-selected="true" aria-controls="bo-panel-articles" data-panel="articles" class="bo-tab pb-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Articles catalog</span>
+              </button>
+              <button role="tab" id="bo-tab-deals" aria-selected="false" aria-controls="bo-panel-deals" data-panel="deals" class="bo-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Deals &amp; Solds</span>
+              </button>
+              <button role="tab" id="bo-tab-events" aria-selected="false" aria-controls="bo-panel-events" data-panel="events" class="bo-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Store events</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Articles Table -->
+            <div role="tabpanel" id="bo-panel-articles" aria-labelledby="bo-tab-articles" class="bo-panel pt-5">
+              <!-- COMPONENT: table-standard -->
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Article</span></th>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Category</span></th>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Price</span></th>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Leaf Pts</span></th>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Stock</span></th>
+                      <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant text-right"><span data-design-text-token="label-md">Action</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="articles-tbody" class="divide-y divide-light-outline-variant">
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                      <td class="px-4 py-3 flex items-center gap-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk_cCpWA8Ve0M-6L-eCtJbuAd1uzGvbuKcIH-uhiBhdypv9ZlOvOVZbq5nyVuVcpbMd5uQKGSu2ZPq3n8PPtGsc-PjUJ9K0QixX5lF5v3udru77U3XckMjQAPYU-FaK_args_c0MXJae-wfbYuO5tmCY4RL_zX2wDO6WjbMjFTCYshEnl73A5oXMbFWiKIQxAXConuw5cOto7KND7QRLiiEO_EJWYJ3PO36G1cxvKUiaJROIjmu8_L" alt class="w-10 h-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="7763848f37fc6d30===../../images/prod_cicaplast.jpg">
+                        <div>
+                          <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Cicaplast Baume B5+ 100ml</p>
+                          <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU-LRP-104</p>
+                        </div>
+                      </td>
+                      <td class="px-4 py-3 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Skincare</td>
+                      <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€13.50</td>
+                      <td class="px-4 py-3 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+27 pts</td>
+                      <td class="px-4 py-3">
+                        <span class="inline-flex px-2 py-0.5 bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-md" data-design-text-token="label-md">-20% Sold</span>
+                      </td>
+                      <td class="px-4 py-3 text-right">
+                        <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:border-light-primary">Edit</button>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                      <td class="px-4 py-3 flex items-center gap-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSnAa8LXIulaEqvViyuAgkU4Y_oEnfrNuSRh3Fapd-3NGoNuiQE4GS4eFWdxIgyhhE8EqSr3HMLbyGj2yUPB6XG5SW5jiFw-RQFIUhH187qMSkw_QnHd8E4T5juX-IQeSjwUui_9lrNBO0arY1-s4sXYnZ-fd05htI9mT9Cd_6fKe0m-4oqXT0wCDV-aFMs8FheUcYToTHo_wB_glGn_AMqws9MxmHRztwSgnqvFqeIBSudyPrTR_qmQ" alt class="w-10 h-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="5e4d9464648185e8===../../images/prod_hyaluronic.jpg">
+                        <div>
+                          <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Minéral 89 Hyaluronic Serum</p>
+                          <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU-VCH-209</p>
+                        </div>
+                      </td>
+                      <td class="px-4 py-3 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Skincare</td>
+                      <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€24.90</td>
+                      <td class="px-4 py-3 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+25 pts</td>
+                      <td class="px-4 py-3">
+                        <span class="inline-flex px-2 py-0.5 bg-success-container text-on-success-container rounded-sm font-label text-label-md" data-design-text-token="label-md">In stock (42)</span>
+                      </td>
+                      <td class="px-4 py-3 text-right">
+                        <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:border-light-primary">Edit</button>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                      <td class="px-4 py-3 flex items-center gap-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX0wSQd358akat8rNQejOmwoYCdLyzEqTpZtYnC4QpwVFNxHZRjY5bC1Q0U09hLbRBxuLsb97bl6r0EcHIXVspm7KP7-u4THcic8fusJZ3p6WL3MZYB1ew5s1NpSqAk1ueUD_2zHijTl8sIb2WzDHXzoAWIUoH0Co6exf20grSQMUeOkFfssSNOiOZcJ6cS8BPaG5BGVpdG0UNZWI9e_1VkiEJWZ2EGrLByykPitN4CtZRinmRAkU" alt class="w-10 h-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="2a423345dd815364===../../images/prod_magnesium.jpg">
+                        <div>
+                          <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Magnesium Bisglycinate 90ct</p>
+                          <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU-NTC-088</p>
+                        </div>
+                      </td>
+                      <td class="px-4 py-3 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Supplements</td>
+                      <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€21.90</td>
+                      <td class="px-4 py-3 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+22 pts</td>
+                      <td class="px-4 py-3">
+                        <span class="inline-flex px-2 py-0.5 bg-warning-container text-on-warning-container rounded-sm font-label text-label-md" data-design-text-token="label-md">Low stock (6)</span>
+                      </td>
+                      <td class="px-4 py-3 text-right">
+                        <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:border-light-primary">Edit</button>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                      <td class="px-4 py-3 flex items-center gap-3">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDP7zwYuIdAWQMnrqqil8AaA8bqNT7GVT-2pwYhwSm-SBfiwqOpjQrpkSeGMwZmiAbxf7lRg1xk-93r0psxHB4ngwv9l_sJHvxirCd1-FAEphaGytk4DvtjkB2jYX7uhwgL_pUIETV4rzTu_GwUUCsEsa75-H1BaRBbMGV-b_vezczCgYdw2Ou8oFws2Ktz_x_3ceg-chvmlBPf0JlbohYCElT9sm2Gyq3YTxvfAq6UPP_iJwil_ArO" alt class="w-10 h-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="1700b6c039f0d64e===../../images/prod_spf_fluid.jpg">
+                        <div>
+                          <p class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Sun Secure Fluid SPF50+ 50ml</p>
+                          <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU-SVR-311</p>
+                        </div>
+                      </td>
+                      <td class="px-4 py-3 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Suncare</td>
+                      <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">€17.40</td>
+                      <td class="px-4 py-3 font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">+18 pts</td>
+                      <td class="px-4 py-3">
+                        <span class="inline-flex px-2 py-0.5 bg-success-container text-on-success-container rounded-sm font-label text-label-md" data-design-text-token="label-md">In stock (28)</span>
+                      </td>
+                      <td class="px-4 py-3 text-right">
+                        <button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:border-light-primary">Edit</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Panel 2: Deals & Solds -->
+            <div role="tabpanel" id="bo-panel-deals" aria-labelledby="bo-tab-deals" hidden class="bo-panel pt-5">
+              <div id="deals-grid" class="grid grid-cols-3 items-stretch gap-5">
+                <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between">
+                      <span class="px-2 py-0.5 bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md">Seasonal Sold</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 1–20</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Winter Barrier Care -20%</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">Applies to 12 barrier repair &amp; cleansing articles + 2x Leaf Points.</p>
+                  </div>
+                  <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-success tabular-nums">Active</span>
+                    <button type="button" class="font-label text-label-md text-light-primary hover:underline">Manage</button>
+                  </div>
+                </article>
+
+                <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between">
+                      <span class="px-2 py-0.5 bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-md">Bundle Deal</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Ongoing</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-light-on-surface">2 Sun Secure Fluids for €30</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">Automatic cart discount when 2 SPF50+ fluids are added.</p>
+                  </div>
+                  <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-success tabular-nums">Active</span>
+                    <button type="button" class="font-label text-label-md text-light-primary hover:underline">Manage</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Panel 3: Store Events -->
+            <div role="tabpanel" id="bo-panel-events" aria-labelledby="bo-tab-events" hidden class="bo-panel pt-5">
+              <div id="events-grid" class="grid grid-cols-3 items-stretch gap-5">
+                <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3">
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center justify-between">
+                      <span class="px-2 py-0.5 bg-light-tertiary-container text-light-on-tertiary-container rounded-sm font-label text-label-md">Workshop</span>
+                      <span class="font-mono text-mono-sm text-light-primary tabular-nums">+50 Leaf Pts</span>
+                    </div>
+                    <h3 class="font-title text-title-md text-light-on-surface">Winter Skin Diagnostic</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">Sat, Dec 12 · 10:30 AM · 11/15 seats booked</p>
+                  </div>
+                  <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">In-store</span>
+                    <button type="button" class="font-label text-label-md text-light-primary hover:underline">Edit event</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Create Modal (Articles / Deals & Solds / Events) -->
+    <div id="create-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-4">
+      <div class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-5">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" id="modal-title">Create new article</h2>
+          <button type="button" id="close-modal-btn" aria-label="Close modal" class="w-8 h-8 inline-flex items-center justify-center rounded border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="create-form" class="flex flex-col gap-4">
+          <input type="hidden" id="create-type" value="article">
+          <div>
+            <label for="item-title" class="block font-label text-label-md text-light-on-surface mb-1">Title / Name</label>
+            <input id="item-title" type="text" required placeholder="e.g. Bioderma Sensibio H2O 500ml" class="w-full rounded border-light-outline-variant bg-light-surface-container-lowest text-body-md focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="item-price" class="block font-label text-label-md text-light-on-surface mb-1" id="price-label">Price (€)</label>
+              <input id="item-price" type="text" required placeholder="14.90" class="w-full rounded border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="item-pts" class="block font-label text-label-md text-light-on-surface mb-1">Leaf Points</label>
+              <input id="item-pts" type="number" required value="15" class="w-full rounded border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md focus:border-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-light-outline-variant">
+            <button type="button" id="cancel-modal-btn" class="px-4 py-2 rounded border border-light-outline-variant font-label text-label-lg text-light-on-surface">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-lg hover:bg-light-primary-container">Publish</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function() {
+      const boTabs = document.querySelectorAll('.bo-tab');
+      const boPanels = document.querySelectorAll('.bo-panel');
+      const sidebarBtns = document.querySelectorAll('.sidebar-nav-btn');
+
+      function switchPanel(panelName) {
+        boTabs.forEach(t => {
+          const active = t.dataset.panel === panelName;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-light-primary', active);
+          t.classList.toggle('text-light-primary', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        boPanels.forEach(p => {
+          p.hidden = p.id !== `bo-panel-${panelName}`;
+        });
+        sidebarBtns.forEach(b => {
+          const active = b.dataset.navTarget === panelName;
+          b.classList.toggle('bg-light-primary', active);
+          b.classList.toggle('text-light-on-primary', active);
+          b.classList.toggle('text-light-on-surface-variant', !active);
+        });
+      }
+
+      boTabs.forEach(t => t.addEventListener('click', () => switchPanel(t.dataset.panel)));
+      sidebarBtns.forEach(b => b.addEventListener('click', () => switchPanel(b.dataset.navTarget)));
+
+      const modal = document.getElementById('create-modal');
+      const modalTitle = document.getElementById('modal-title');
+      const createType = document.getElementById('create-type');
+      const priceLabel = document.getElementById('price-label');
+
+      document.getElementById('open-create-article-btn').addEventListener('click', () => {
+        createType.value = 'article';
+        modalTitle.textContent = 'Create new article';
+        priceLabel.textContent = 'Price (€)';
+        modal.classList.remove('hidden');
+      });
+
+      document.getElementById('open-create-deal-btn').addEventListener('click', () => {
+        createType.value = 'deal';
+        modalTitle.textContent = 'Create new deal / sold';
+        priceLabel.textContent = 'Discount (e.g. -25%)';
+        modal.classList.remove('hidden');
+      });
+
+      const closeModal = () => modal.classList.add('hidden');
+      document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+      document.getElementById('cancel-modal-btn').addEventListener('click', closeModal);
+
+      document.getElementById('create-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('item-title').value;
+        const price = document.getElementById('item-price').value;
+        const pts = document.getElementById('item-pts').value;
+
+        if (createType.value === 'article') {
+          const tbody = document.getElementById('articles-tbody');
+          const tr = document.createElement('tr');
+          tr.className = 'hover:bg-light-surface-container-low';
+          tr.innerHTML = `
+            <td class="px-4 py-3"><p class="font-title text-title-sm text-light-on-surface">${title}</p><p class="font-mono text-mono-sm text-light-on-surface-variant">SKU-NEW-001</p></td>
+            <td class="px-4 py-3 font-body text-body-md text-light-on-surface-variant">Skincare</td>
+            <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface tabular-nums">€${price}</td>
+            <td class="px-4 py-3 font-mono text-mono-sm text-light-primary tabular-nums">+${pts} pts</td>
+            <td class="px-4 py-3"><span class="inline-flex px-2 py-0.5 bg-success-container text-on-success-container rounded-sm font-label text-label-md">In stock</span></td>
+            <td class="px-4 py-3 text-right"><button type="button" class="px-2.5 py-1 rounded border border-light-outline-variant font-label text-label-md text-light-primary">Edit</button></td>
+          `;
+          tbody.prepend(tr);
+          const kpi = document.getElementById('kpi-articles');
+          kpi.textContent = String(parseInt(kpi.textContent, 10) + 1);
+          switchPanel('articles');
+        } else {
+          const grid = document.getElementById('deals-grid');
+          const card = document.createElement('article');
+          card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col justify-between gap-3';
+          card.innerHTML = `
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="px-2 py-0.5 bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md">${price} Sold</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Just created</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface">${title}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Awards +${pts} bonus Leaf Points per purchase.</p>
+            </div>
+            <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-success tabular-nums">Active</span>
+              <button type="button" class="font-label text-label-md text-light-primary hover:underline">Manage</button>
+            </div>
+          `;
+          grid.prepend(card);
+          const kpi = document.getElementById('kpi-deals');
+          kpi.textContent = String(parseInt(kpi.textContent, 10) + 1);
+          switchPanel('deals');
+        }
+        e.target.reset();
+        closeModal();
+      });
+    })();
+  </script>
+
+
+</body></html>

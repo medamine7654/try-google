@@ -1,0 +1,8 @@
+{
+  "name": "Verdant Apothecary",
+  "description": "Dermo-cosmetic apothecary storefront, Leaf Points loyalty, checkout, and pharmacist store backoffice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
